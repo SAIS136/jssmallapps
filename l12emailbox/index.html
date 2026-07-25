@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Box</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+
+      <h3>This is Email Box. You can divided by a comma (',')</h3>
+
+      <form action="" method="" class="form">
+        <input type="email" name="emails[]" id="emails" class="form-control" placeholder="Enter email address...">
+        <textarea name="msg" id="msg" class="form-control" placeholder="Enter Message"></textarea>
+        <div class="justify-content-end">
+          <button type="submit" class="btn">Send</button>
+        </div>
+      </form>
+
+      <div class="emailcontainer">
+        <!-- <span class="email">Sample One</span>
+        <span class="email">Sample Two</span>
+        <span class="email">Sample Three</span>
+        <span class="email">Sample Four</span>
+        <span class="email">Sample Five</span> -->
+      </div>
+
+    </div>
+
+    <script type="text/javascript" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Tabs</h2>
+
+        <ul class="nav">
+            <li class="nav-item">
+                <button type="button" id="autoclick" class="tablinks active" onclick="gettab(event,'home')">Home</button>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="tablinks" onclick="gettab(event,'profile')">Profile</button>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="tablinks" onclick="gettab(event,'contact')">Contact</button>
+            </li>
+            <li class="nav-item">
+                <button type="button" class="tablinks" onclick="gettab(event,'setting')">Setting</button>
+            </li>
+        </ul>
+
+
+        <div class="tab-content">
+
+            <div id="home" class="tab-panel">
+                <span class="btn-close">&times;</span>
+                <h3>This is Home Informations</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software including versions of Lorem Ipsum.</p>
+            </div>
+
+            <div id="profile" class="tab-panel">
+                <span class="btn-close">&times;</span>
+                <h3>This is Home Profiles</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software including versions of Lorem Ipsum.</p>
+            </div>
+
+            <div id="contact" class="tab-panel">
+                <span class="btn-close">&times;</span>
+                <h3>This is Home Contact</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software including versions of Lorem Ipsum.</p>
+            </div>
+
+            <div id="setting" class="tab-panel">
+                <span class="btn-close">&times;</span>
+                <h3>This is Home Settings</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software including versions of Lorem Ipsum.</p>
+            </div>
+
+        </div>
+
+
+
+
+
+    </div>
+
+
+
+
+
+    <script type="text/javascript" src="./app.js"></script>
+</body>
+</html>

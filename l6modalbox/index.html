@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal Box</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Login Form</h2>
+        <button type="button" id="modal-btn" class="modal-btn">Login</button>
+
+
+        <div id="login-modal" class="modal fade">
+            <div class="modal-dialog">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <span class="btn-close" title="Close Model">&times;</span>
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.m0MrRZscbuT9gpnQ35ldYwHaGs?pid=Api&h=220&P=0" class="avatar" alt="avatar">
+                    </div>
+
+                    <div class="modal-body">
+                        <form action="" method="">
+
+                            <div class="form-group">
+                                <label class="username"><b>Username</b></label>
+                                <input type="text" name="username" id="username" class="form-control" placeholder="Enter Username" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="password"><b>Password</b></label>
+                                <input type="password" name="password" id="password" class="form-control" placeholder="Enter Password" required>
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn">Login</button>
+                            </div>
+
+                            <label>
+                                <input type="checkbox" name="checkbox" id="checkbox">Remember Me
+                            </label>
+
+
+                        </form>
+                    </div>
+
+                    <div class="modal-footer">
+                        <span class="forgot">Forgot <a href="javascript:voida(0);">password ?</a></span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+
+
+
+
+    <script type="text/javascript" src="./app.js"></script>
+</body>
+</html>
